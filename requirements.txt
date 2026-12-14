@@ -1,0 +1,8 @@
+faster-whisper>=1.0
+rapidfuzz>=3.0
+anthropic>=0.40
+torch
+pyannote.audio>=3.1   # only needed for mono recordings
+gradio>=4.0
+pandas
+python-dotenv

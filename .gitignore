@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated demo database (run make_demo_db.py)
+shop.db
